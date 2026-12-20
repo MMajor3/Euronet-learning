@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Euronet Group — Platforma szkoleniowa IT i Cyberbezpieczeństwa</title>
+  <meta
+    name="description"
+    content="Portal szkoleniowy B2B Euronet Group obejmujący IT, cyberbezpieczeństwo, SZBI (ISO/IEC 27001), NIS2, uKSC i Security Awareness."
+  />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('euronet_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css?family=Jost:200,300,400,500,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./design-tokens.css" />
+  <link rel="stylesheet" href="./styles/app.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Przejdź do treści głównej</a>
+
+  <div id="app" class="app-shell">
+    <!-- Rendered dynamically by js/app.js -->
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+  <script defer src="./js/icons.js"></script>
+  <script defer src="./js/db.js"></script>
+  <script defer src="./js/pdf.js"></script>
+  <script defer src="./js/media.js"></script>
+  <script defer src="./js/desk3d.js"></script>
+  <script defer src="./js/views/home.js"></script>
+  <script defer src="./js/views/auth.js"></script>
+  <script defer src="./js/views/panel.js"></script>
+  <script defer src="./js/views/profile.js"></script>
+  <script defer src="./js/views/phishing.js"></script>
+  <script defer src="./js/views/desk.js"></script>
+  <script defer src="./js/views/classification.js"></script>
+  <script defer src="./js/views/incident.js"></script>
+  <script defer src="./js/views/passwords.js"></script>
+  <script defer src="./js/views/course.js"></script>
+  <script defer src="./js/views/admin.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>

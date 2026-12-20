@@ -1,0 +1,4 @@
+/kurs/design-tokens.css /design-tokens.css 200
+/kurs/styles/* /styles/:splat 200
+/kurs/js/* /js/:splat 200
+/* /index.html 200

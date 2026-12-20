@@ -1,0 +1,75 @@
+/* ==========================================================================
+   Euronet Group Learning Portal — Design Tokens (euronet.net.pl)
+   Light Editorial Portal + Single Brand Accent · High Contrast WCAG AA/AAA
+   ========================================================================== */
+
+:root {
+  /* Light Portal Surfaces */
+  --bg-page: #FFFFFF;
+  --bg-alt: #F6F8FA;
+  --bg-hover: #EEF2F6;
+
+  /* Mother-Site Dark Header & Home Hero Band */
+  --bg-hero: #020F18;
+  --bg-hero-mid: #031019;
+  --bg-hero-panel: #0B1723;
+  --border-hero: rgba(255, 255, 255, 0.12);
+  --border-hero-strong: rgba(255, 255, 255, 0.24);
+
+  /* Single Brand Accent (euronet.net.pl Mint -> Accessible Emerald on Light) */
+  --accent-dark-bg: #45DAA7;
+  --accent-dark-bg-hover: #5BE3B4;
+  --accent-dark-on: #020F18;
+
+  --accent: #0E7C61;
+  --accent-hover: #0A634D;
+  --accent-tint: #EFF8F5;
+
+  /* Neutral Text (WCAG AA/AAA) */
+  --text-primary: #111C27;
+  --text-body: #3E4F61;
+  --text-muted: #5A6B7D;
+
+  --text-on-dark: #F8FAFC;
+  --text-on-dark-muted: #9CB0C2;
+
+  /* Borders */
+  --border: #E5EAF0;
+  --border-strong: #C2CDD8;
+
+  /* Quiet Semantic Feedback (Quiz Only) */
+  --feedback-ok-text: #0B5E49;
+  --feedback-ok-bg: #EFF8F5;
+  --feedback-ok-border: #B9E2D5;
+
+  --feedback-err-text: #991B1B;
+  --feedback-err-bg: #FEF2F2;
+  --feedback-err-border: #F5C2C2;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing (8px rhythm) */
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  /* Layout */
+  --header-height: 64px;
+  --container-max: 1160px;
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --ease: ease;
+}

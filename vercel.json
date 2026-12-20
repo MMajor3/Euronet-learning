@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/kurs/design-tokens.css", "destination": "/design-tokens.css" },
+    { "source": "/kurs/styles/(.*)", "destination": "/styles/$1" },
+    { "source": "/kurs/js/(.*)", "destination": "/js/$1" },
+    { "source": "/((?!design-tokens\\.css|styles/|js/|schema\\.sql).*)", "destination": "/index.html" }
+  ]
+}
